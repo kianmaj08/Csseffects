@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>30 CSS‑Effekte – Demo</title>
+  <meta name="description" content="Sammlung von 30 einfachen CSS-Effekten zum direkten Ausprobieren.">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div id="progress"></div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1>30 CSS‑Effekte</h1>
+      <nav class="nav">
+        <a href="#effekte">Zur Übersicht</a>
+        <a href="#parallax">Parallax</a>
+        <a href="#modal">Modal</a>
+        <a href="#accordion">Accordion</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <p class="intro">Hier siehst du 30 verschiedene CSS‑Effekte. Fast alles funktioniert nur mit HTML/CSS, nur der Scroll‑Fortschritt oben nutzt ein paar Zeilen JS.</p>
+
+    <section id="effekte" class="grid">
+      <!-- 1: Button Farbtransition -->
+      <article class="card">
+        <h2>1) Button Farbtransition</h2>
+        <p>Ein weicher Übergang zwischen zwei Farben beim Hover.</p>
+        <button class="btn btn-transition">Hover mich</button>
+      </article>
+
+      <!-- 2: Scale Card -->
+      <article class="card">
+        <h2>2) Scale auf Hover</h2>
+        <p>Die Karte wird minimal größer und hebt sich ab.</p>
+        <div class="demo-box scale-hover">Bewege die Maus</div>
+      </article>
+
+      <!-- 3: 3D Tilt -->
+      <article class="card">
+        <h2>3) 3D‑Tilt</h2>
+        <p>Perspektive mit <code>transform: rotateX/rotateY</code>.</p>
+        <div class="demo-3d">3D</div>
+      </article>
+
+      <!-- 4: Schatten-Elevation -->
+      <article class="card">
+        <h2>4) Schatten‑Elevation</h2>
+        <p>Stärkerer Schatten bei Hover.</p>
+        <div class="demo-box shadow-elev">Hover</div>
+      </article>
+
+      <!-- 5: Animierter Border-Gradient -->
+      <article class="card">
+        <h2>5) Animierter Border‑Gradient</h2>
+        <p>Bewegter Verlauf am Rand.</p>
+        <div class="border-gradient">Rahmen</div>
+      </article>
+
+      <!-- 6: Animierter Hintergrund-Gradient -->
+      <article class="card">
+        <h2>6) Animierter Hintergrund‑Gradient</h2>
+        <p>Langsamer Farbwechsel im Hintergrund.</p>
+        <div class="bg-gradient">Farbverlauf</div>
+      </article>
+
+      <!-- 7: Text-Gradient -->
+      <article class="card">
+        <h2>7) Text‑Gradient</h2>
+        <p>Verlauf nur im Text.</p>
+        <div class="text-gradient">Gradient Text</div>
+      </article>
+
+      <!-- 8: Underline aus der Mitte -->
+      <article class="card">
+        <h2>8) Underline aus der Mitte</h2>
+        <p>Die Linie wächst von innen nach außen.</p>
+        <a href="#" class="link-underline">Ein Link</a>
+      </article>
+
+      <!-- 9: Typewriter -->
+      <article class="card">
+        <h2>9) Typewriter</h2>
+        <p>Schreibmaschinen‑Effekt nur mit CSS.</p>
+        <div class="typewriter"><span>Das ist ein CSS‑Typewriter.</span></div>
+      </article>
+
+      <!-- 10: Blinkender Cursor -->
+      <article class="card">
+        <h2>10) Blinkender Cursor</h2>
+        <p>Einfacher Cursor mit <code>::after</code>.</p>
+        <div class="cursor-blink">Text</div>
+      </article>
+
+      <!-- 11: Marquee -->
+      <article class="card">
+        <h2>11) Marquee</h2>
+        <p>Lauftext ohne veraltetes <code>&lt;marquee&gt;</code>.</p>
+        <div class="marquee"><span>Das bewegt sich von rechts nach links – ganz ohne &lt;marquee&gt;.</span></div>
+      </article>
+
+      <!-- 12: Pulse -->
+      <article class="card">
+        <h2>12) Pulse</h2>
+        <p>Skalierung in einer Schleife.</p>
+        <div class="dot pulse"></div>
+      </article>
+
+      <!-- 13: Spin -->
+      <article class="card">
+        <h2>13) Spin</h2>
+        <p>Dreht sich endlos.</p>
+        <div class="spinner"></div>
+      </article>
+
+      <!-- 14: Bounce -->
+      <article class="card">
+        <h2>14) Bounce</h2>
+        <p>Federnde Bewegung.</p>
+        <div class="ball bounce"></div>
+      </article>
+
+      <!-- 15: Wiggle -->
+      <article class="card">
+        <h2>15) Wiggle</h2>
+        <p>Kleines Wackeln auf Hover.</p>
+        <div class="demo-box wiggle">Hover</div>
+      </article>
+
+      <!-- 16: Skeleton Loader -->
+      <article class="card">
+        <h2>16) Skeleton Loader</h2>
+        <p>Shimmer‑Platzhalter für Laden.</p>
+        <div class="skeleton">
+          <div class="skeleton-avatar"></div>
+          <div class="skeleton-line"></div>
+          <div class="skeleton-line short"></div>
+        </div>
+      </article>
+
+      <!-- 17: Bild-Shimmer -->
+      <article class="card">
+        <h2>17) Bild‑Shimmer</h2>
+        <p>Schimmer über einem Bild.</p>
+        <div class="img-shimmer">
+          <div class="shine"></div>
+        </div>
+      </article>
+
+      <!-- 18: Button-Ripple (CSS) -->
+      <article class="card">
+        <h2>18) Button‑Ripple (CSS)</h2>
+        <p>Welle beim Klicken via <code>:active</code>.</p>
+        <button class="btn btn-ripple">Klick mich</button>
+      </article>
+
+      <!-- 19: Tooltip -->
+      <article class="card">
+        <h2>19) Tooltip</h2>
+        <p>Nur mit CSS über <code>:hover</code>.</p>
+        <button class="tooltip" aria-label="Hallo, ich bin ein Tooltip!">Hover mich
+          <span class="tooltip-box">Hallo, ich bin ein Tooltip!</span>
+        </button>
+      </article>
+
+      <!-- 20: Dropdown nur CSS -->
+      <article class="card">
+        <h2>20) Dropdown (nur CSS)</h2>
+        <div class="dropdown">
+          <button class="btn">Menü</button>
+          <ul class="dropdown-menu">
+            <li><a href="#">Punkt A</a></li>
+            <li><a href="#">Punkt B</a></li>
+            <li><a href="#">Punkt C</a></li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- 21: Accordion (Checkbox-Hack) -->
+      <article id="accordion" class="card">
+        <h2>21) Accordion (CSS)</h2>
+        <div class="accordion">
+          <input id="acc1" type="checkbox">
+          <label for="acc1">Abschnitt 1</label>
+          <div class="acc-panel">Inhalt 1 – nur CSS.</div>
+
+          <input id="acc2" type="checkbox">
+          <label for="acc2">Abschnitt 2</label>
+          <div class="acc-panel">Inhalt 2 – nur CSS.</div>
+        </div>
+      </article>
+
+      <!-- 22: Modal via :target -->
+      <article id="modal" class="card">
+        <h2>22) Modal via <code>:target</code></h2>
+        <a class="btn" href="#open-modal">Modal öffnen</a>
+        <div id="open-modal" class="modal">
+          <div class="modal-dialog">
+            <a href="#" class="modal-close" aria-label="Schließen">×</a>
+            <h3>Hallo Modal</h3>
+            <p>Ganz ohne JS.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- 23: Flip Card -->
+      <article class="card">
+        <h2>23) Flip‑Card</h2>
+        <div class="flip">
+          <div class="flip-inner">
+            <div class="flip-front">Vorne</div>
+            <div class="flip-back">Hinten</div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 24: Neon Glow Text -->
+      <article class="card">
+        <h2>24) Neon‑Glow‑Text</h2>
+        <div class="neon">Neon</div>
+      </article>
+
+      <!-- 25: Glassmorphism -->
+      <article class="card glass-wrap">
+        <h2>25) Glassmorphism</h2>
+        <div class="glass">Glas‑Card</div>
+      </article>
+
+      <!-- 26: Clip‑Path Reveal -->
+      <article class="card">
+        <h2>26) Clip‑Path Reveal</h2>
+        <div class="clip-reveal">Hover für Reveal</div>
+      </article>
+
+      <!-- 27: Bild‑Filter (Graustufen → Farbe) -->
+      <article class="card">
+        <h2>27) Bild‑Filter</h2>
+        <img class="filter-img" src="assets/img/placeholder.jpg" alt="Platzhalter">
+      </article>
+
+      <!-- 28: Parallax Background -->
+      <article id="parallax" class="card no-pad">
+        <h2>28) Parallax</h2>
+        <div class="parallax">Parallax Bereich</div>
+      </article>
+
+      <!-- 29: Sticky Blur Header -->
+      <article class="card">
+        <h2>29) Sticky‑Header mit Blur</h2>
+        <p>Oben sieht man den Effekt beim Scrollen.</p>
+        <div class="demo-box">Scroll einfach</div>
+      </article>
+
+      <!-- 30: Scroll‑Progress (mit JS) -->
+      <article class="card">
+        <h2>30) Scroll‑Progress</h2>
+        <p>Der Balken ganz oben füllt sich je nach Scrollposition.</p>
+        <div class="demo-box">Der Effekt steckt im Balken über dem Header.</div>
+      </article>
+    </section>
+
+    <section class="credits">
+      <h2>Hinweise</h2>
+      <ul>
+        <li>Alle Effekte sind minimal und leicht anpassbar.</li>
+        <li>Die meisten nutzen nur CSS. Der Fortschrittsbalken nutzt 6 Zeilen JS.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 – CSS‑Effekte Demo. Erstellt für Unterrichtszwecke.</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
